@@ -1,0 +1,1 @@
+import{a0 as e}from"./index-Dw9H7uOi.js";function u(s){return e.put("/users/me",s)}function n(s){return e.put("/users/me/password",s)}function a(s){return e.get("/admin/users",{params:s})}function i(s,r){return e.put(`/admin/users/${s}/status`,{status:r})}function o(s){return e.post("/admin/users",s)}export{i as a,o as b,n as c,a as g,u};
